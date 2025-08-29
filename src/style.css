@@ -1,0 +1,94 @@
+/* Reset and base styles */
+:where(*, *::before, *::after) {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #b98acc 0%, #f7e9ff 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+}
+
+main {
+  max-width: 340px;
+  height: 540px;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(80, 40, 120, 0.15);
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.image-sec {
+  flex: 1 1 450px;
+  width: 100%;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  overflow: hidden;
+  position: relative;
+}
+
+.image-sec img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.5s;
+  display: block;
+}
+
+.info-sec {
+  background: #f7e9ff;
+  padding: 18px 24px 24px 24px; /* top, right, bottom, left */
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+  box-shadow: 0 -2px 12px rgba(185, 138, 204, 0.07);
+}
+
+.info-sec div {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  align-items: center;
+}
+
+.info-sec div button {
+  width: 70px;
+  height: 40px;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  background: #e0c3fc;
+  color: #5c2676;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(185, 138, 204, 0.08);
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+
+.info-sec div button:hover,
+.info-sec div button:focus {
+  background: #b98acc;
+  color: #fff;
+  transform: translateY(-2px) scale(1.05);
+  outline: none;
+}
+
+.info-sec div button:active {
+  background: #5c2676;
+  color: #fff;
+  transform: scale(0.98);
+}
+
+.info-sec div button.active {
+  background: #5c2676;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(92, 38, 118, 0.15);
+  transform: scale(1.08);
+}
